@@ -92,7 +92,7 @@ focusing on **clean architecture, clarity, and impact**.
 
 <p>
   <a href="mailto:adharshanimp@gmail.com">
-    <img src="https://img.shields.io/badge/Email-adarshanimp@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-adharshanimp@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/Adharshan98">
     <img src="https://img.shields.io/badge/GitHub-Adharshan98-black?style=for-the-badge&logo=github"/>
