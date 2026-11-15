@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adharshan%20N&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Vision%20%C2%B7%20LLM%20Systems%20%C2%B7%20Backend%20Engineering&descSize=16&descAlignY=56" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adharshan%20N&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Vision%20%C2%B7%20Trustworthy%20AI%20%C2%B7%20LLM%20Systems&descSize=16&descAlignY=56" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4A9FC4&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+(AI+%26+ML)+%40+VIT+Chennai;Systems+that+observe%2C+reason%2C+and+assist;Turning+models+into+services+people+can+call" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4A9FC4&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+(AI+%26+ML)+%40+VIT+Chennai;Auditing+models+beyond+accuracy;Turning+models+into+services+people+can+call" />
 
 <br>
 
@@ -19,11 +19,12 @@
 
 I build **AI systems that survive contact with the real world** — not notebooks that hit a good accuracy score and stop there.
 
-My work sits where **computer vision**, **LLM retrieval**, and **backend engineering** meet: taking a model and turning it into a service that runs reliably, answers honestly, and doesn't fall over when the input gets messy. I care about clean architecture, evaluation that isn't self-flattering, and knowing exactly why a system fails before claiming it works.
+My work sits where **computer vision**, **trustworthy AI**, **LLM retrieval** and **backend engineering** meet: taking a model and turning it into a service that runs reliably, answers honestly, and doesn't fall over when the input gets messy. I care about clean architecture, evaluation that isn't self-flattering, and knowing exactly why a system fails before claiming it works.
 
 ```yaml
 education:  B.Tech CSE (AI & ML) — VIT Chennai
-core:       [ computer vision, RAG systems, backend APIs ]
+core:       [ computer vision, model auditing & XAI, RAG systems, backend APIs ]
+research:   fairness and explainability of brain-age deep networks (manuscript under review)
 exploring:  LLM system design · DSA · production architectures
 open_to:    AI/ML internships · research · collaboration
 based_in:   Chennai, India
@@ -31,10 +32,27 @@ based_in:   Chennai, India
 
 <br>
 
+## ◆ &nbsp;Research
+
+<table>
+<tr><td>
+
+**Beyond Accuracy: A Layered Audit of Site Disparities in a Brain-Age Model**<br>
+<sub>Adharshan N\*, Jaaiwanth K\*, Shridevi S · \*equal contribution · <b>under review, 2026</b></sub>
+
+A brain-age network can be accurate overall and still be systematically off at one scanning site. We audited a UK Biobank-pretrained SFCN fine-tuned on 485 IXI brain MRIs and found a **≈5-year brain-age offset at one site**, stable across 8 age adjustments, 3 seeds and 6 cross-validation fold assignments, and present before fine-tuning. Intensity, smoothness, head size and cohort covariates did not explain it — so we report a site effect, not proven scanner bias.
+
+<a href="https://github.com/Jaaiwanth/brain-age-fairness-xai"><b>Code, fairness passport & reproduction steps →</b></a>
+
+</td></tr>
+</table>
+
+<br>
+
 ## ◆ &nbsp;Toolkit
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,tensorflow,opencv,fastapi,git,github,linux,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,java,c,git,github,linux,vscode&theme=dark" />
 </div>
 
 <br>
@@ -42,7 +60,15 @@ based_in:   Chennai, India
 <table>
 <tr>
 <td><b>ML & Vision</b></td>
-<td><code>NumPy</code> <code>Pandas</code> <code>Scikit-learn</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>Optical Flow</code></td>
+<td><code>PyTorch</code> <code>TensorFlow</code> <code>Keras</code> <code>Scikit-learn</code> <code>OpenCV</code> <code>NumPy</code> <code>Pandas</code> <code>Optical Flow</code></td>
+</tr>
+<tr>
+<td><b>Trustworthy AI</b></td>
+<td><code>Grad-CAM / HiResCAM</code> <code>Integrated Gradients</code> <code>Conformal Prediction</code> <code>Equivalence Testing</code> <code>ComBat / LEACE</code></td>
+</tr>
+<tr>
+<td><b>Medical Imaging</b></td>
+<td><code>MRI preprocessing</code> <code>ANTsPy</code> <code>nibabel</code> <code>nilearn</code></td>
 </tr>
 <tr>
 <td><b>Generative AI</b></td>
@@ -62,14 +88,14 @@ based_in:   Chennai, India
 <tr>
 <td width="50%" valign="top">
 
-#### Hawkeye — Open Intelligence System
-<sub>`Python` · `OpenCV` · `NumPy` · `FastAPI`</sub>
+#### Brain-Age Fairness & XAI Audit
+<sub>`Python` · `PyTorch` · `ANTsPy` · `statsmodels`</sub>
 
-Real-time crowd and motion analysis for public-safety monitoring. Crowd-density estimation and panic-detection logic built over optical-flow signals, served through REST endpoints for downstream alerting.
+A layered audit of a brain-age deep network on 485 MRIs: equivalence-tested group fairness, site probing, intensity stress tests, attribution sanity checks and per-site conformal uncertainty — summarised in a one-page **fairness passport**. Test error 3.71 years; every number regenerated by script.
 
-> Reading human movement to catch danger before it escalates.
+> Accurate is not the same as fair — this is how to tell the difference.
 
-<a href="https://github.com/YeswanthRam28/Hawkeye"><b>View repository →</b></a> <sub>collaborative</sub>
+<a href="https://github.com/Jaaiwanth/brain-age-fairness-xai"><b>View repository →</b></a> <sub>collaborative · paper under review</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -88,14 +114,14 @@ Upload a PDF, ask questions, get grounded answers. A complete RAG pipeline runni
 <tr>
 <td width="50%" valign="top">
 
-#### Apple Stock Forecast
-<sub>`TensorFlow` · `Streamlit` · `Pandas`</sub>
+#### Hawkeye — Open Intelligence System
+<sub>`Python` · `OpenCV` · `NumPy` · `FastAPI`</sub>
 
-30-day AAPL closing-price forecast from a stacked LSTM over windowed historical data, with a full normalization and sequence-generation pipeline. Streamlit dashboard plots predictions against actuals.
+Real-time crowd and motion analysis for public-safety monitoring. Crowd-density estimation and panic-detection logic built over optical-flow signals, served through REST endpoints for downstream alerting.
 
-> Sequential market data, rendered as a readable forward view.
+> Reading human movement to catch danger before it escalates.
 
-<a href="https://github.com/Adharshan98/apple-stock-lstm-forecast"><b>View repository →</b></a>
+<a href="https://github.com/YeswanthRam28/Hawkeye"><b>View repository →</b></a> <sub>collaborative</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -113,14 +139,13 @@ Face-recognition attendance capture that removes manual roll-call entirely. Live
 </tr>
 </table>
 
+<sub>Also: <a href="https://github.com/Adharshan98/apple-stock-lstm-forecast">Apple Stock Forecast</a> — stacked-LSTM 30-day price forecast with a Streamlit dashboard.</sub>
+
 <br>
 
 ## ◆ &nbsp;Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Adharshan98&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4A9FC4&text_color=e6edf3&icon_color=4A9FC4&include_all_commits=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adharshan98&layout=compact&hide_border=true&bg_color=0d1117&title_color=4A9FC4&text_color=e6edf3&langs_count=8" />
 
 <img height="165" src="https://streak-stats.demolab.com?user=Adharshan98&hide_border=true&background=0d1117&ring=4A9FC4&fire=4A9FC4&currStreakLabel=4A9FC4&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" />
 
@@ -151,3 +176,4 @@ Face-recognition attendance capture that removes manual roll-call entirely. Live
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2c5364,100:0f2027&height=70&section=footer" />
 
 </div>
+
