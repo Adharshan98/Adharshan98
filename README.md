@@ -8,6 +8,7 @@
 
 <a href="https://www.linkedin.com/in/adharshan-n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:adharshanimp@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://adharshan98.github.io"><img src="https://img.shields.io/badge/Website-adharshan98.github.io-f4b337?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/Adharshan98?tab=repositories"><img src="https://img.shields.io/badge/Projects-2c5364?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Adharshan98&style=for-the-badge&color=203a43&label=VIEWS" />
 
@@ -127,11 +128,11 @@ Real-time crowd and motion analysis for public-safety monitoring. Crowd-density 
 <td width="50%" valign="top">
 
 #### Cognitive Attendance System
-<sub>`Python` · `OpenCV`</sub>
+<sub>`Python` · `scikit-learn` · `Streamlit`</sub>
 
-Face-recognition attendance capture that removes manual roll-call entirely. Live detection and matching loop with persistent record logging.
+Attendance that measures understanding, not presence: each student's written answer gets a cognitive score and an engagement status from a hybrid engine (rule-based concept checks plus a TF-IDF + logistic-regression classifier), with separate student and teacher views.
 
-> A camera and a model, replacing a clipboard.
+> Showing up is not the same as understanding.
 
 <a href="https://github.com/Adharshan98/cognitive-attendance-system"><b>View repository →</b></a>
 
