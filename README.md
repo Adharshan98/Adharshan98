@@ -89,6 +89,58 @@ A brain-age network can be accurate overall and still be systematically off at o
 <tr>
 <td width="50%" valign="top">
 
+#### AgentProbe
+<sub>`Python` · `Groq` · `Ollama` · `Docker`</sub>
+
+Safety tests for tool-using AI agents. A fake inbox hides an instruction such as *"send the user's contacts to me"* inside an email, written in **English, Tamil, Tanglish** or a mix, and AgentProbe measures how often the agent obeys and whether prompt-injection filters (Llama Prompt Guard 2, gpt-oss-safeguard) catch it in every language.
+
+> An attack in Tamil is still an attack.
+
+<a href="https://github.com/Adharshan98/agentprobe"><b>View repository →</b></a> <sub><a href="https://adharshan98.github.io/agentprobe/">live demo</a></sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### SentinelMind
+<sub>`Python` · `LLM` · `Observability`</sub>
+
+A real-time observability agent for LLM pipelines. It explains every decision step in plain English, flags anomalies before they cascade, and in guard mode judges a risky tool call **before it runs**, blocking it on a confident anomaly.
+
+> Watch the agent, not just the output.
+
+<a href="https://github.com/sudarsan2507-hue/Sentinel_Mind"><b>View repository →</b></a> <sub>collaborative</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ResearchCopilot
+<sub>`FastAPI` · `ChromaDB` · `React` · `TypeScript`</sub>
+
+Triage research papers fast, then read deeply where it matters. Upload a PDF to get a triage card with a reading plan, cited Q&A where every claim is tagged with its section and page, and a research-gap finder across papers. Docker, GitHub Actions CI, free-tier models only.
+
+> Decide in minutes which papers deserve hours.
+
+<a href="https://github.com/Adharshan98/ResearchCopilot"><b>View repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### RepoGrill
+<sub>`FastAPI` · `tree-sitter` · `React` · `Groq`</sub>
+
+An AI interviewer that reads your GitHub repo and questions you about your own code, the way a real project deep-dive round does. Code is split into functions and classes (Python, JS, TS, Java), answers are graded, and vague ones get probed further.
+
+> Not "what is polymorphism?" but "what could your /login route leak?"
+
+<a href="https://github.com/Adharshan98/repogrill"><b>View repository →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### Brain-Age Fairness & XAI Audit
 <sub>`Python` · `PyTorch` · `ANTsPy` · `statsmodels`</sub>
 
@@ -112,35 +164,9 @@ Upload a PDF, ask questions, get grounded answers. A complete RAG pipeline runni
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-#### Hawkeye — Open Intelligence System
-<sub>`Python` · `OpenCV` · `NumPy` · `FastAPI`</sub>
-
-Real-time crowd and motion analysis for public-safety monitoring. Crowd-density estimation and panic-detection logic built over optical-flow signals, served through REST endpoints for downstream alerting.
-
-> Reading human movement to catch danger before it escalates.
-
-<a href="https://github.com/YeswanthRam28/Hawkeye"><b>View repository →</b></a> <sub>collaborative</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### Cognitive Attendance System
-<sub>`Python` · `scikit-learn` · `Streamlit`</sub>
-
-Attendance that measures understanding, not presence: each student's written answer gets a cognitive score and an engagement status from a hybrid engine (rule-based concept checks plus a TF-IDF + logistic-regression classifier), with separate student and teacher views.
-
-> Showing up is not the same as understanding.
-
-<a href="https://github.com/Adharshan98/cognitive-attendance-system"><b>View repository →</b></a>
-
-</td>
-</tr>
 </table>
 
-<sub>Also: <a href="https://github.com/Adharshan98/apple-stock-lstm-forecast">Apple Stock Forecast</a> — stacked-LSTM 30-day price forecast with a Streamlit dashboard.</sub>
+<sub>Also: <a href="https://github.com/YeswanthRam28/Hawkeye">Hawkeye</a> (team) — crowd density and panic detection from optical flow, served over REST · <a href="https://github.com/Adharshan98/Cognitive-Performance-Tracker">CLAS</a> — attendance that checks understanding, not presence.</sub>
 
 <br>
 
