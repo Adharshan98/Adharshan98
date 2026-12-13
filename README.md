@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adharshan%20N&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Vision%20%C2%B7%20Trustworthy%20AI%20%C2%B7%20LLM%20Systems&descSize=16&descAlignY=56" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adharshan%20N&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Security%20%C2%B7%20LLM%20Evaluation%20%C2%B7%20Backend&descSize=16&descAlignY=56" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4A9FC4&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+(AI+%26+ML)+%40+VIT+Chennai;Auditing+models+beyond+accuracy;Turning+models+into+services+people+can+call" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4A9FC4&center=true&vCenter=true&width=820&height=45&lines=I+stress-test+AI+agents+in+English%2C+Tamil+and+Tanglish;and+build+the+monitors+that+catch+them+misbehaving;Open+to+internships%2C+May%E2%80%93July+2027" />
 
 <br>
 
@@ -18,17 +18,16 @@
 
 ## ◆ &nbsp;About
 
-I build **AI systems that survive contact with the real world** — not notebooks that hit a good accuracy score and stop there.
+I **break AI agents on purpose**, then build the tools that catch them.
 
-My work sits where **computer vision**, **trustworthy AI**, **LLM retrieval** and **backend engineering** meet: taking a model and turning it into a service that runs reliably, answers honestly, and doesn't fall over when the input gets messy. I care about clean architecture, evaluation that isn't self-flattering, and knowing exactly why a system fails before claiming it works.
+AI agents now read emails and web pages and then *act*: they send messages, read contacts, call APIs. One hidden line in that content can hijack them. I test how often that works, in **English, Tamil and Tanglish**, and I build the monitors, evaluations and backends that make agents safe to ship. Every number I report comes from a script you can rerun.
 
 ```yaml
-education:  B.Tech CSE (AI & ML) — VIT Chennai
-core:       [ computer vision, model auditing & XAI, RAG systems, backend APIs ]
-research:   fairness and explainability of brain-age deep networks (manuscript under review)
-exploring:  LLM system design · DSA · production architectures
-open_to:    AI/ML internships · research · collaboration
-based_in:   Chennai, India
+education:  B.Tech CSE (AI & ML), VIT Chennai, 3rd year
+focus:      [ AI agent security, LLM evaluation, trustworthy AI, backend APIs ]
+research:   2 papers under review: brain-age fairness audit · GradeRAG (FIRE 2026)
+internship: Research Intern, NIT Tiruchirappalli (May–July 2026)
+open_to:    internships, Summer 2027 · anywhere in India or remote
 ```
 
 <br>
@@ -46,6 +45,14 @@ A brain-age network can be accurate overall and still be systematically off at o
 <a href="https://github.com/Jaaiwanth/brain-age-fairness-xai"><b>Code, fairness passport & reproduction steps →</b></a>
 
 </td></tr>
+<tr><td>
+
+**GradeRAG: A Retrieval-Augmented Generation System with a Persistent Mistake Knowledge Graph for Cross-Question Failure Learning**<br>
+<sub>Co-author · NIT Tiruchirappalli research internship · <b>under review, FIRE 2026 (ACM)</b></sub>
+
+A RAG system that remembers its own mistakes: it works out whether each wrong answer came from bad retrieval or bad reasoning, stores the failure in a knowledge graph, and searches differently next time. I owned the Mistral-7B and Qwen3-8B pipelines.
+
+</td></tr>
 </table>
 
 <br>
@@ -59,6 +66,10 @@ A brain-age network can be accurate overall and still be systematically off at o
 <br>
 
 <table>
+<tr>
+<td><b>AI Security</b></td>
+<td><code>Prompt-injection testing</code> <code>Agent red-teaming</code> <code>Llama Prompt Guard 2</code> <code>gpt-oss-safeguard</code> <code>LLM-as-judge</code></td>
+</tr>
 <tr>
 <td><b>ML & Vision</b></td>
 <td><code>PyTorch</code> <code>TensorFlow</code> <code>Keras</code> <code>Scikit-learn</code> <code>OpenCV</code> <code>NumPy</code> <code>Pandas</code> <code>Optical Flow</code></td>
@@ -77,7 +88,7 @@ A brain-age network can be accurate overall and still be systematically off at o
 </tr>
 <tr>
 <td><b>Backend</b></td>
-<td><code>FastAPI</code> <code>REST</code> <code>Uvicorn</code> <code>Streamlit</code> <code>Git Workflows</code></td>
+<td><code>FastAPI</code> <code>Flask</code> <code>REST</code> <code>WebSockets</code> <code>SQLite</code> <code>Docker</code> <code>GitHub Actions</code></td>
 </tr>
 </table>
 
@@ -176,7 +187,6 @@ Upload a PDF, ask questions, get grounded answers. A complete RAG pipeline runni
 
 <img height="165" src="https://streak-stats.demolab.com?user=Adharshan98&hide_border=true&background=0d1117&ring=4A9FC4&fire=4A9FC4&currStreakLabel=4A9FC4&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adharshan98&bg_color=0d1117&color=e6edf3&line=4A9FC4&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Graph" />
 
 </div>
 
@@ -195,7 +205,7 @@ Upload a PDF, ask questions, get grounded answers. A complete RAG pipeline runni
 
 <div align="center">
 
-### Open to AI/ML internships, research collaborations, and hard problems.
+### Open to internships, Summer 2027: AI security, LLM evaluation, backend.
 
 <a href="https://www.linkedin.com/in/adharshan-n/"><img src="https://img.shields.io/badge/Start_a_conversation-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:adharshanimp@gmail.com"><img src="https://img.shields.io/badge/adharshanimp@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
