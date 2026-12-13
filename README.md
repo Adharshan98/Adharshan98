@@ -6,9 +6,14 @@
 
 <br>
 
+<a href="https://adharshan98.github.io"><img src="assets/portfolio-button.svg" width="520" alt="View my portfolio: adharshan98.github.io (interactive site, live AI-attack demo, projects, résumé)" /></a>
+
+<sub>adharshan98.github.io</sub>
+
+<br>
+
 <a href="https://www.linkedin.com/in/adharshan-n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:adharshanimp@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://adharshan98.github.io"><img src="https://img.shields.io/badge/Portfolio-adharshan98.github.io-f4b337?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/Adharshan98?tab=repositories"><img src="https://img.shields.io/badge/Projects-2c5364?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Adharshan98&style=for-the-badge&color=203a43&label=VIEWS" />
 

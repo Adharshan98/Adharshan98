@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="96" viewBox="0 0 640 96">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f4b337"/><stop offset="1" stop-color="#ffd36b"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="634" height="90" rx="16" fill="none" stroke="#f4b337" stroke-width="3" opacity=".5">
+    <animate attributeName="opacity" values=".15;.75;.15" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="10" y="10" width="620" height="76" rx="12" fill="url(#g)"/>
+  <circle cx="58" cy="48" r="22" fill="#0d1117"/>
+  <path d="M51 37 L68 48 L51 59 Z" fill="#f4b337"/>
+  <text x="96" y="45" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0d1117" letter-spacing="1">VIEW MY PORTFOLIO</text>
+  <text x="97" y="69" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#3a2a05">interactive site · live AI-attack demo · projects · résumé</text>
+  <g>
+    <text x="598" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="800" fill="#0d1117" text-anchor="end">→</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;6 0;0 0" dur="1.2s" repeatCount="indefinite"/>
+  </g>
+</svg>
