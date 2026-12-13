@@ -8,7 +8,7 @@
 
 <a href="https://www.linkedin.com/in/adharshan-n/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:adharshanimp@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://adharshan98.github.io"><img src="https://img.shields.io/badge/Website-adharshan98.github.io-f4b337?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://adharshan98.github.io"><img src="https://img.shields.io/badge/Portfolio-adharshan98.github.io-f4b337?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/Adharshan98?tab=repositories"><img src="https://img.shields.io/badge/Projects-2c5364?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Adharshan98&style=for-the-badge&color=203a43&label=VIEWS" />
 
@@ -18,7 +18,7 @@
 
 ## ◆ &nbsp;About
 
-I **break AI agents on purpose**, then build the tools that catch them.
+I **break AI agents on purpose**, then build the tools that catch them. &nbsp;→&nbsp; **[See my portfolio](https://adharshan98.github.io)**
 
 AI agents now read emails and web pages and then *act*: they send messages, read contacts, call APIs. One hidden line in that content can hijack them. I test how often that works, in **English, Tamil and Tanglish**, and I build the monitors, evaluations and backends that make agents safe to ship. Every number I report comes from a script you can rerun.
 
@@ -207,6 +207,7 @@ Upload a PDF, ask questions, get grounded answers. A complete RAG pipeline runni
 
 ### Open to internships, Summer 2027: AI security, LLM evaluation, backend.
 
+<a href="https://adharshan98.github.io"><img src="https://img.shields.io/badge/See_my_portfolio-f4b337?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/adharshan-n/"><img src="https://img.shields.io/badge/Start_a_conversation-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:adharshanimp@gmail.com"><img src="https://img.shields.io/badge/adharshanimp@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
